@@ -1,0 +1,1 @@
+{"name":"forex-intelligence-events","private":true,"version":"6.0.0","type":"module","scripts":{"dev":"netlify dev","check":"node --check netlify/functions/calendar.mjs && node --check netlify/functions/quotes.mjs && node --check netlify/functions/macro.mjs"},"engines":{"node":">=20"}}
